@@ -3,18 +3,18 @@
 * s3
 * dynamodb
 
-## azure
+## Azure
 
 * blob 
 * cosmos
 * sql
 
-## nosql
+## NoSQL
 
 * mongodb
 * redis
 
-## rdbms 
+## RDBMS
 
 * cloudsql
 * mariadb
@@ -23,5 +23,5 @@
 * postgresql
 * sqlsever 
 
-## warehouse 
+## WAREHOUSE 
 * bigquery
