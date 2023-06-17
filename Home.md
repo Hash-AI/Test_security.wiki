@@ -1,0 +1,1 @@
+For number of downloads =>  https://pepy.tech/project/openai
