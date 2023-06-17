@@ -26,6 +26,9 @@
 ## WAREHOUSE 
 * bigquery
 
+
+# Competitors R&D
+
 ## PyCaret
 * None
 
